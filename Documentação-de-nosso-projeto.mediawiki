@@ -1,0 +1,7 @@
+Documentação de nosso projeto
+
+[Tabelas 1.pdf](https://github.com/user-attachments/files/15740849/Tabelas.1.pdf)
+
+[Tabelas 1(Planilha1).csv](https://github.com/user-attachments/files/15740872/Tabelas.1.Planilha1.csv)
+
+Acima Tem as tabelas tanto em PDF quanto CVS com o tempo irei atualizando as tabelas para verem o processo do nosso jogo
